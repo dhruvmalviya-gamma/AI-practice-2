@@ -1,0 +1,3 @@
+# Refunds
+
+Refunds are allowed within 30 days. Products must be unused.
